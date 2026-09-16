@@ -1,0 +1,9 @@
+name=OPlus桌面Google搜索栏
+version=2.3
+versionCode=23
+author=Rove24
+description=一加/ColorOS系统桌面底栏原生启用谷歌搜索栏(QSB)并补全返回与回到主屏过渡动画
+minApiVersion=102
+targetApiVersion=102
+staticScope=true
+autoHotReload=true

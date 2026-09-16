@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.android.launcher</item>
+    </string-array>
+    <string name="app_desc">一加/ColorOS系统桌面任务栏下方强制启用谷歌搜索栏(QSB)小部件及设置项</string>
+    <string name="app_name">OPlus桌面Google搜索栏</string>
+</resources>

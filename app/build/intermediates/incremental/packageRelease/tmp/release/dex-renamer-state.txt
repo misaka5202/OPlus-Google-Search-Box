@@ -1,0 +1,4 @@
+#Thu Sep 17 06:30:22 CST 2026
+base.0=D\:\\Download\\Quick Share\\OPlus Google Search Box\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

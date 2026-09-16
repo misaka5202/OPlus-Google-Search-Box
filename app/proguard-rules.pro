@@ -1,0 +1,3 @@
+-keep class com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule { *; }
+-dontwarn **
+-dontoptimize

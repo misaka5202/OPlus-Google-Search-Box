@@ -1,0 +1,37 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.github.rove24.oplusqsb.app-mergeReleaseResources-1:/values/values.xml",
+            "map": [
+                {
+                    "source": "D:\\Download\\Quick Share\\OPlus Google Search Box\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "3,2",
+                        "startColumns": "4,4",
+                        "startOffsets": "109,55",
+                        "endColumns": "77,53",
+                        "endOffsets": "182,104"
+                    },
+                    "to": {
+                        "startLines": "5,6",
+                        "startColumns": "4,4",
+                        "startOffsets": "156,234",
+                        "endColumns": "77,53",
+                        "endOffsets": "229,283"
+                    }
+                },
+                {
+                    "source": "D:\\Download\\Quick Share\\OPlus Google Search Box\\app\\src\\main\\res\\values\\arrays.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "19",
+                        "endOffsets": "151"
+                    }
+                }
+            ]
+        }
+    ]
+}

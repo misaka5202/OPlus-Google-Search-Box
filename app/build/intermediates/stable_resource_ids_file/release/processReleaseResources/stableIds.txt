@@ -1,0 +1,3 @@
+com.github.rove24.oplusqsb:string/app_desc = 0x7f020000
+com.github.rove24.oplusqsb:string/app_name = 0x7f020001
+com.github.rove24.oplusqsb:array/xposed_scope = 0x7f010000

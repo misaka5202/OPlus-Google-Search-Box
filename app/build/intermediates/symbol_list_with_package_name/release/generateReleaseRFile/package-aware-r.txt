@@ -1,0 +1,4 @@
+com.github.rove24.oplusqsb
+array xposed_scope
+string app_desc
+string app_name

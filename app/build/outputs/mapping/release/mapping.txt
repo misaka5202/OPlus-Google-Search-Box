@@ -1,0 +1,774 @@
+# compiler: R8
+# compiler_version: 9.2.14
+# min_api: 28
+# common_typos_disable
+# {"id":"com.android.tools.r8.mapping","version":"2.2"}
+# pg_map_id: 723103f6620672d609868d25782cc52bc67c8142851a0bb3dc3342b1db058b18
+# pg_map_hash: SHA-256 723103f6620672d609868d25782cc52bc67c8142851a0bb3dc3342b1db058b18
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule -> com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule:
+# {"id":"sourceFile","fileName":"OPlusGoogleSearchBoxModule.java"}
+    1:17:void <clinit>():44:44 -> <clinit>
+    18:21:void <clinit>():55:55 -> <clinit>
+    22:24:void <clinit>():56:56 -> <clinit>
+    25:26:void <clinit>():57:57 -> <clinit>
+    27:28:void <clinit>():58:58 -> <clinit>
+    29:31:void <clinit>():59:59 -> <clinit>
+    1:3:void <init>():33:33 -> <init>
+    4:15:void <init>():61:61 -> <init>
+    1:5:java.lang.Object $r8$lambda$tv2oiHMfe51C2SbzlGjOn3F44eU(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> A
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$u9byprGoIN6FkHEADokzxOUMkIo(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> B
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$vxaT7SBVrOtJbnpWfSOwSCdVo_w(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):0:0 -> C
+      # {"id":"com.android.tools.r8.synthesized"}
+    2:7:java.lang.Object lambda$hookExportBottomSearch$18(io.github.libxposed.api.XposedInterface$Chain):506:506 -> D
+    8:13:java.lang.Object lambda$hookExportBottomSearch$18(io.github.libxposed.api.XposedInterface$Chain):507:507 -> D
+    14:16:java.lang.Object lambda$hookExportBottomSearch$18(io.github.libxposed.api.XposedInterface$Chain):508:508 -> D
+    17:21:java.lang.Object lambda$hookExportBottomSearch$18(io.github.libxposed.api.XposedInterface$Chain):510:510 -> D
+    1:3:java.lang.Object lambda$hookFeatureOption$1(io.github.libxposed.api.XposedInterface$Chain):125:125 -> a
+    1:5:java.lang.Object $r8$lambda$6MkgA4mvMhqPG7PrRbP6kk5fUFg(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$7m8-4rr-xuWbIWhmolCMapVJxLU(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):0:0 -> c
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:boolean checkSingleGoogleTarget(java.lang.Object):997:997 -> checkSingleGoogleTarget
+    8:17:boolean checkSingleGoogleTarget(java.lang.Object):999:999 -> checkSingleGoogleTarget
+    18:23:boolean checkSingleGoogleTarget(java.lang.Object):1000:1000 -> checkSingleGoogleTarget
+    24:30:boolean checkSingleGoogleTarget(java.lang.Object):1001:1001 -> checkSingleGoogleTarget
+    31:40:boolean checkSingleGoogleTarget(java.lang.Object):1008:1008 -> checkSingleGoogleTarget
+    41:46:boolean checkSingleGoogleTarget(java.lang.Object):1009:1009 -> checkSingleGoogleTarget
+    47:62:boolean checkSingleGoogleTarget(java.lang.Object):1011:1011 -> checkSingleGoogleTarget
+    63:64:boolean checkSingleGoogleTarget(java.lang.Object):1012:1012 -> checkSingleGoogleTarget
+    65:72:boolean checkSingleGoogleTarget(java.lang.Object):1014:1014 -> checkSingleGoogleTarget
+    73:80:boolean checkSingleGoogleTarget(java.lang.Object):1015:1015 -> checkSingleGoogleTarget
+    81:94:boolean checkSingleGoogleTarget(java.lang.Object):1016:1016 -> checkSingleGoogleTarget
+    95:100:boolean checkSingleGoogleTarget(java.lang.Object):1027:1027 -> checkSingleGoogleTarget
+    101:108:boolean checkSingleGoogleTarget(java.lang.Object):1028:1028 -> checkSingleGoogleTarget
+    1:5:java.lang.Object $r8$lambda$8kZ_gnfTM2Me_TNuuLkk_JPYO4g(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):0:0 -> d
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$9-rUl37yU9piAlp60C9EOSrEZCQ(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> e
+      # {"id":"com.android.tools.r8.synthesized"}
+    5:9:android.view.View extractLauncherAppWidgetHostView(android.view.View):841:841 -> extractLauncherAppWidgetHostView
+    10:13:android.view.View extractLauncherAppWidgetHostView(android.view.View):844:844 -> extractLauncherAppWidgetHostView
+    14:16:android.view.View extractLauncherAppWidgetHostView(android.view.View):845:845 -> extractLauncherAppWidgetHostView
+    17:26:android.view.View extractLauncherAppWidgetHostView(android.view.View):847:847 -> extractLauncherAppWidgetHostView
+    27:30:android.view.View extractLauncherAppWidgetHostView(android.view.View):848:848 -> extractLauncherAppWidgetHostView
+    31:34:android.view.View extractLauncherAppWidgetHostView(android.view.View):849:849 -> extractLauncherAppWidgetHostView
+    35:38:android.view.View extractLauncherAppWidgetHostView(android.view.View):850:850 -> extractLauncherAppWidgetHostView
+    39:44:android.view.View extractLauncherAppWidgetHostView(android.view.View):854:854 -> extractLauncherAppWidgetHostView
+    45:48:android.view.View extractLauncherAppWidgetHostView(android.view.View):855:855 -> extractLauncherAppWidgetHostView
+    49:53:android.view.View extractLauncherAppWidgetHostView(android.view.View):856:856 -> extractLauncherAppWidgetHostView
+    54:57:android.view.View extractLauncherAppWidgetHostView(android.view.View):859:859 -> extractLauncherAppWidgetHostView
+    58:68:android.view.View extractLauncherAppWidgetHostView(android.view.View):860:860 -> extractLauncherAppWidgetHostView
+    1:5:java.lang.Object $r8$lambda$9PuG2K0TSWkG9JRqMzrqkgVlcmE(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):0:0 -> f
+      # {"id":"com.android.tools.r8.synthesized"}
+    3:7:android.view.View findEnclosingWidgetView(android.view.View):903:903 -> findEnclosingWidgetView
+    8:15:android.view.View findEnclosingWidgetView(android.view.View):906:906 -> findEnclosingWidgetView
+    16:25:android.view.View findEnclosingWidgetView(android.view.View):907:907 -> findEnclosingWidgetView
+    5:11:android.view.View findGoogleWidgetInViewGroup(android.view.ViewGroup):883:883 -> findGoogleWidgetInViewGroup
+    12:15:android.view.View findGoogleWidgetInViewGroup(android.view.ViewGroup):885:885 -> findGoogleWidgetInViewGroup
+    16:19:android.view.View findGoogleWidgetInViewGroup(android.view.ViewGroup):886:886 -> findGoogleWidgetInViewGroup
+    20:26:android.view.View findGoogleWidgetInViewGroup(android.view.ViewGroup):887:887 -> findGoogleWidgetInViewGroup
+    27:33:android.view.View findGoogleWidgetInViewGroup(android.view.ViewGroup):888:888 -> findGoogleWidgetInViewGroup
+    34:37:android.view.View findGoogleWidgetInViewGroup(android.view.ViewGroup):892:892 -> findGoogleWidgetInViewGroup
+    38:50:android.view.View findGoogleWidgetInViewGroup(android.view.ViewGroup):893:893 -> findGoogleWidgetInViewGroup
+    5:14:android.view.View findTopGoogleSearchWidget(java.lang.Object):871:871 -> findTopGoogleSearchWidget
+    15:22:android.view.View findTopGoogleSearchWidget(java.lang.Object):872:872 -> findTopGoogleSearchWidget
+    23:28:android.view.View findTopGoogleSearchWidget(java.lang.Object):874:874 -> findTopGoogleSearchWidget
+    1:5:java.lang.Object $r8$lambda$AdGmcv8hLI1zBwDKEAGqWERwLTg(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> g
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:11:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1110:1110 -> getAvailableGoogleSearchWidgetComponent
+    12:22:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1111:1111 -> getAvailableGoogleSearchWidgetComponent
+    23:26:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1117:1117 -> getAvailableGoogleSearchWidgetComponent
+    27:42:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1120:1120 -> getAvailableGoogleSearchWidgetComponent
+    43:57:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1121:1121 -> getAvailableGoogleSearchWidgetComponent
+    58:63:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1123:1123 -> getAvailableGoogleSearchWidgetComponent
+    64:80:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1127:1127 -> getAvailableGoogleSearchWidgetComponent
+    81:94:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1128:1128 -> getAvailableGoogleSearchWidgetComponent
+    95:116:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1129:1129 -> getAvailableGoogleSearchWidgetComponent
+    117:121:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1130:1130 -> getAvailableGoogleSearchWidgetComponent
+    122:137:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1133:1133 -> getAvailableGoogleSearchWidgetComponent
+    138:151:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1134:1134 -> getAvailableGoogleSearchWidgetComponent
+    152:173:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1135:1135 -> getAvailableGoogleSearchWidgetComponent
+    174:176:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1136:1136 -> getAvailableGoogleSearchWidgetComponent
+    177:192:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1139:1139 -> getAvailableGoogleSearchWidgetComponent
+    193:198:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1140:1140 -> getAvailableGoogleSearchWidgetComponent
+    199:220:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1141:1141 -> getAvailableGoogleSearchWidgetComponent
+    221:223:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1142:1142 -> getAvailableGoogleSearchWidgetComponent
+    224:245:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1147:1147 -> getAvailableGoogleSearchWidgetComponent
+    246:249:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1151:1151 -> getAvailableGoogleSearchWidgetComponent
+    250:259:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1152:1152 -> getAvailableGoogleSearchWidgetComponent
+    260:269:android.content.ComponentName getAvailableGoogleSearchWidgetComponent(android.content.Context):1156:1156 -> getAvailableGoogleSearchWidgetComponent
+    1:10:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):785:785 -> getBottomSearchWidgetView
+    11:20:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):786:786 -> getBottomSearchWidgetView
+    21:26:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):787:787 -> getBottomSearchWidgetView
+    27:32:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):788:788 -> getBottomSearchWidgetView
+    33:40:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):791:791 -> getBottomSearchWidgetView
+    41:44:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):792:792 -> getBottomSearchWidgetView
+    45:48:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):793:793 -> getBottomSearchWidgetView
+    49:51:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):794:794 -> getBottomSearchWidgetView
+    52:55:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):798:798 -> getBottomSearchWidgetView
+    56:59:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):799:799 -> getBottomSearchWidgetView
+    60:85:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):803:803 -> getBottomSearchWidgetView
+    86:96:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):809:809 -> getBottomSearchWidgetView
+    97:99:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):810:810 -> getBottomSearchWidgetView
+    100:105:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):811:811 -> getBottomSearchWidgetView
+    106:115:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):813:813 -> getBottomSearchWidgetView
+    116:123:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):814:814 -> getBottomSearchWidgetView
+    124:129:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):816:816 -> getBottomSearchWidgetView
+    130:135:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):817:817 -> getBottomSearchWidgetView
+    136:139:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):818:818 -> getBottomSearchWidgetView
+    140:145:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):819:819 -> getBottomSearchWidgetView
+    146:153:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):821:821 -> getBottomSearchWidgetView
+    154:157:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):822:822 -> getBottomSearchWidgetView
+    158:161:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):823:823 -> getBottomSearchWidgetView
+    162:169:android.view.View getBottomSearchWidgetView(java.lang.ClassLoader,java.lang.Object):824:824 -> getBottomSearchWidgetView
+    3:8:java.lang.Object getLauncherFromContext(java.lang.ClassLoader):1181:1181 -> getLauncherFromContext
+    9:14:java.lang.Object getLauncherFromContext(java.lang.ClassLoader):1182:1182 -> getLauncherFromContext
+    15:21:java.lang.Object getLauncherFromContext(java.lang.ClassLoader):1183:1183 -> getLauncherFromContext
+    22:27:java.lang.Object getLauncherFromContext(java.lang.ClassLoader):1188:1188 -> getLauncherFromContext
+    28:39:java.lang.Object getLauncherFromContext(java.lang.ClassLoader):1189:1189 -> getLauncherFromContext
+    40:45:java.lang.Object getLauncherFromContext(java.lang.ClassLoader):1190:1190 -> getLauncherFromContext
+    46:59:java.lang.Object getLauncherFromContext(java.lang.ClassLoader):1191:1191 -> getLauncherFromContext
+    60:71:java.lang.Object getLauncherFromContext(java.lang.ClassLoader):1193:1193 -> getLauncherFromContext
+    1:5:java.lang.Object $r8$lambda$BiQPBNQYzagVxRyE9MYLrGHahik(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):0:0 -> h
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:2:void hookAnimations(java.lang.ClassLoader):151:152 -> hookAnimations
+    3:3:void hookAnimations(java.lang.ClassLoader):154:154 -> hookAnimations
+    4:4:void hookAnimations(java.lang.ClassLoader):190:190 -> hookAnimations
+    5:5:void hookAnimations(java.lang.ClassLoader):192:192 -> hookAnimations
+    6:8:void hookAnimations(java.lang.ClassLoader):197:199 -> hookAnimations
+    9:9:void hookAnimations(java.lang.ClassLoader):201:201 -> hookAnimations
+    10:10:void hookAnimations(java.lang.ClassLoader):207:207 -> hookAnimations
+    11:11:void hookAnimations(java.lang.ClassLoader):213:213 -> hookAnimations
+    12:14:void hookAnimations(java.lang.ClassLoader):218:220 -> hookAnimations
+    15:15:void hookAnimations(java.lang.ClassLoader):222:222 -> hookAnimations
+    16:16:void hookAnimations(java.lang.ClassLoader):250:250 -> hookAnimations
+    17:17:void hookAnimations(java.lang.ClassLoader):252:252 -> hookAnimations
+    18:18:void hookAnimations(java.lang.ClassLoader):257:257 -> hookAnimations
+    19:19:void hookAnimations(java.lang.ClassLoader):262:262 -> hookAnimations
+    20:21:void hookAnimations(java.lang.ClassLoader):264:265 -> hookAnimations
+    22:22:void hookAnimations(java.lang.ClassLoader):267:267 -> hookAnimations
+    23:23:void hookAnimations(java.lang.ClassLoader):284:284 -> hookAnimations
+    24:24:void hookAnimations(java.lang.ClassLoader):289:289 -> hookAnimations
+    25:25:void hookAnimations(java.lang.ClassLoader):291:291 -> hookAnimations
+    26:26:void hookAnimations(java.lang.ClassLoader):301:301 -> hookAnimations
+    27:27:void hookAnimations(java.lang.ClassLoader):306:306 -> hookAnimations
+    28:28:void hookAnimations(java.lang.ClassLoader):308:308 -> hookAnimations
+    29:29:void hookAnimations(java.lang.ClassLoader):314:314 -> hookAnimations
+    30:30:void hookAnimations(java.lang.ClassLoader):319:319 -> hookAnimations
+    31:31:void hookAnimations(java.lang.ClassLoader):321:321 -> hookAnimations
+    32:32:void hookAnimations(java.lang.ClassLoader):327:327 -> hookAnimations
+    33:33:void hookAnimations(java.lang.ClassLoader):332:332 -> hookAnimations
+    34:34:void hookAnimations(java.lang.ClassLoader):334:334 -> hookAnimations
+    35:35:void hookAnimations(java.lang.ClassLoader):340:340 -> hookAnimations
+    36:36:void hookAnimations(java.lang.ClassLoader):346:346 -> hookAnimations
+    37:39:void hookAnimations(java.lang.ClassLoader):351:353 -> hookAnimations
+    40:40:void hookAnimations(java.lang.ClassLoader):355:355 -> hookAnimations
+    41:41:void hookAnimations(java.lang.ClassLoader):362:362 -> hookAnimations
+    42:42:void hookAnimations(java.lang.ClassLoader):367:367 -> hookAnimations
+    43:43:void hookAnimations(java.lang.ClassLoader):369:369 -> hookAnimations
+    44:44:void hookAnimations(java.lang.ClassLoader):383:383 -> hookAnimations
+    45:45:void hookAnimations(java.lang.ClassLoader):389:389 -> hookAnimations
+    46:48:void hookAnimations(java.lang.ClassLoader):393:395 -> hookAnimations
+    49:49:void hookAnimations(java.lang.ClassLoader):397:397 -> hookAnimations
+    50:50:void hookAnimations(java.lang.ClassLoader):404:404 -> hookAnimations
+    51:51:void hookAnimations(java.lang.ClassLoader):410:410 -> hookAnimations
+    52:54:void hookAnimations(java.lang.ClassLoader):415:417 -> hookAnimations
+    55:55:void hookAnimations(java.lang.ClassLoader):427:427 -> hookAnimations
+    56:56:void hookAnimations(java.lang.ClassLoader):429:429 -> hookAnimations
+    57:60:void hookAnimations(java.lang.ClassLoader):433:436 -> hookAnimations
+    61:61:void hookAnimations(java.lang.ClassLoader):455:455 -> hookAnimations
+    62:62:void hookAnimations(java.lang.ClassLoader):457:457 -> hookAnimations
+    1:11:void hookContainerAndPopup(java.lang.ClassLoader):558:558 -> hookContainerAndPopup
+    12:23:void hookContainerAndPopup(java.lang.ClassLoader):559:559 -> hookContainerAndPopup
+    24:35:void hookContainerAndPopup(java.lang.ClassLoader):560:560 -> hookContainerAndPopup
+    36:42:void hookContainerAndPopup(java.lang.ClassLoader):569:569 -> hookContainerAndPopup
+    43:63:void hookContainerAndPopup(java.lang.ClassLoader):571:571 -> hookContainerAndPopup
+    64:67:void hookContainerAndPopup(java.lang.ClassLoader):575:575 -> hookContainerAndPopup
+    68:74:void hookContainerAndPopup(java.lang.ClassLoader):576:576 -> hookContainerAndPopup
+    75:86:void hookContainerAndPopup(java.lang.ClassLoader):577:577 -> hookContainerAndPopup
+    87:93:void hookContainerAndPopup(java.lang.ClassLoader):590:590 -> hookContainerAndPopup
+    94:114:void hookContainerAndPopup(java.lang.ClassLoader):592:592 -> hookContainerAndPopup
+    115:120:void hookContainerAndPopup(java.lang.ClassLoader):597:597 -> hookContainerAndPopup
+    121:126:void hookContainerAndPopup(java.lang.ClassLoader):598:598 -> hookContainerAndPopup
+    127:135:void hookContainerAndPopup(java.lang.ClassLoader):599:599 -> hookContainerAndPopup
+    136:147:void hookContainerAndPopup(java.lang.ClassLoader):600:600 -> hookContainerAndPopup
+    148:159:void hookContainerAndPopup(java.lang.ClassLoader):602:602 -> hookContainerAndPopup
+    160:166:void hookContainerAndPopup(java.lang.ClassLoader):621:621 -> hookContainerAndPopup
+    167:196:void hookContainerAndPopup(java.lang.ClassLoader):623:623 -> hookContainerAndPopup
+    197:218:void hookContainerAndPopup(java.lang.ClassLoader):628:628 -> hookContainerAndPopup
+    1:19:void hookExportBottomSearch(java.lang.ClassLoader):469:469 -> hookExportBottomSearch
+    20:29:void hookExportBottomSearch(java.lang.ClassLoader):471:471 -> hookExportBottomSearch
+    30:41:void hookExportBottomSearch(java.lang.ClassLoader):472:472 -> hookExportBottomSearch
+    42:46:void hookExportBottomSearch(java.lang.ClassLoader):479:479 -> hookExportBottomSearch
+    47:56:void hookExportBottomSearch(java.lang.ClassLoader):481:481 -> hookExportBottomSearch
+    57:68:void hookExportBottomSearch(java.lang.ClassLoader):482:482 -> hookExportBottomSearch
+    69:73:void hookExportBottomSearch(java.lang.ClassLoader):490:490 -> hookExportBottomSearch
+    74:81:void hookExportBottomSearch(java.lang.ClassLoader):492:492 -> hookExportBottomSearch
+    82:93:void hookExportBottomSearch(java.lang.ClassLoader):493:493 -> hookExportBottomSearch
+    94:98:void hookExportBottomSearch(java.lang.ClassLoader):502:502 -> hookExportBottomSearch
+    99:106:void hookExportBottomSearch(java.lang.ClassLoader):504:504 -> hookExportBottomSearch
+    107:118:void hookExportBottomSearch(java.lang.ClassLoader):505:505 -> hookExportBottomSearch
+    119:125:void hookExportBottomSearch(java.lang.ClassLoader):512:512 -> hookExportBottomSearch
+    126:146:void hookExportBottomSearch(java.lang.ClassLoader):514:514 -> hookExportBottomSearch
+    147:152:void hookExportBottomSearch(java.lang.ClassLoader):518:518 -> hookExportBottomSearch
+    153:160:void hookExportBottomSearch(java.lang.ClassLoader):519:519 -> hookExportBottomSearch
+    161:172:void hookExportBottomSearch(java.lang.ClassLoader):520:520 -> hookExportBottomSearch
+    173:177:void hookExportBottomSearch(java.lang.ClassLoader):529:529 -> hookExportBottomSearch
+    178:185:void hookExportBottomSearch(java.lang.ClassLoader):531:531 -> hookExportBottomSearch
+    186:197:void hookExportBottomSearch(java.lang.ClassLoader):532:532 -> hookExportBottomSearch
+    198:204:void hookExportBottomSearch(java.lang.ClassLoader):539:539 -> hookExportBottomSearch
+    205:226:void hookExportBottomSearch(java.lang.ClassLoader):541:541 -> hookExportBottomSearch
+    1:10:void hookFeatureOption(java.lang.ClassLoader):101:101 -> hookFeatureOption
+    11:19:void hookFeatureOption(java.lang.ClassLoader):102:102 -> hookFeatureOption
+    20:32:void hookFeatureOption(java.lang.ClassLoader):103:103 -> hookFeatureOption
+    33:44:void hookFeatureOption(java.lang.ClassLoader):105:105 -> hookFeatureOption
+    45:51:void hookFeatureOption(java.lang.ClassLoader):117:117 -> hookFeatureOption
+    52:78:void hookFeatureOption(java.lang.ClassLoader):119:119 -> hookFeatureOption
+    79:90:void hookFeatureOption(java.lang.ClassLoader):123:123 -> hookFeatureOption
+    91:102:void hookFeatureOption(java.lang.ClassLoader):125:125 -> hookFeatureOption
+    103:109:void hookFeatureOption(java.lang.ClassLoader):126:126 -> hookFeatureOption
+    110:136:void hookFeatureOption(java.lang.ClassLoader):128:128 -> hookFeatureOption
+    137:158:void hookFeatureOption(java.lang.ClassLoader):133:133 -> hookFeatureOption
+    1:11:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):642:642 -> hookSettingsAndLayoutCompat
+    12:17:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):643:643 -> hookSettingsAndLayoutCompat
+    18:27:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):644:644 -> hookSettingsAndLayoutCompat
+    28:39:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):645:645 -> hookSettingsAndLayoutCompat
+    40:46:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):660:660 -> hookSettingsAndLayoutCompat
+    47:67:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):662:662 -> hookSettingsAndLayoutCompat
+    68:73:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):667:667 -> hookSettingsAndLayoutCompat
+    74:83:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):668:668 -> hookSettingsAndLayoutCompat
+    84:95:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):669:669 -> hookSettingsAndLayoutCompat
+    96:107:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):671:671 -> hookSettingsAndLayoutCompat
+    108:114:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):675:675 -> hookSettingsAndLayoutCompat
+    115:141:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):677:677 -> hookSettingsAndLayoutCompat
+    142:153:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):680:680 -> hookSettingsAndLayoutCompat
+    154:165:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):682:682 -> hookSettingsAndLayoutCompat
+    166:172:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):686:686 -> hookSettingsAndLayoutCompat
+    173:196:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):688:688 -> hookSettingsAndLayoutCompat
+    197:208:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):691:691 -> hookSettingsAndLayoutCompat
+    209:220:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):693:693 -> hookSettingsAndLayoutCompat
+    221:227:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):697:697 -> hookSettingsAndLayoutCompat
+    228:255:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):699:699 -> hookSettingsAndLayoutCompat
+    256:276:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):704:704 -> hookSettingsAndLayoutCompat
+    277:282:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):709:709 -> hookSettingsAndLayoutCompat
+    283:291:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):710:710 -> hookSettingsAndLayoutCompat
+    292:303:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):711:711 -> hookSettingsAndLayoutCompat
+    304:315:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):713:713 -> hookSettingsAndLayoutCompat
+    316:322:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):717:717 -> hookSettingsAndLayoutCompat
+    323:352:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):719:719 -> hookSettingsAndLayoutCompat
+    353:374:void hookSettingsAndLayoutCompat(java.lang.ClassLoader):724:724 -> hookSettingsAndLayoutCompat
+    2:4:void lambda$hookContainerAndPopup$22():584:584 -> i
+    5:10:boolean isDescendantOfWorkspace(android.view.View):1039:1039 -> isDescendantOfWorkspace
+    11:18:boolean isDescendantOfWorkspace(android.view.View):1041:1041 -> isDescendantOfWorkspace
+    19:35:boolean isDescendantOfWorkspace(android.view.View):1042:1042 -> isDescendantOfWorkspace
+    36:42:boolean isDescendantOfWorkspace(android.view.View):1045:1045 -> isDescendantOfWorkspace
+    6:9:boolean isGoogleAppInstalled(android.content.Context):1169:1169 -> isGoogleAppInstalled
+    10:16:boolean isGoogleAppInstalled(android.content.Context):1170:1170 -> isGoogleAppInstalled
+    2:5:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):916:916 -> isGoogleInteraction
+    6:9:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):917:917 -> isGoogleInteraction
+    10:17:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):918:918 -> isGoogleInteraction
+    18:25:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):921:921 -> isGoogleInteraction
+    26:34:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):922:922 -> isGoogleInteraction
+    35:45:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):926:926 -> isGoogleInteraction
+    46:68:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):927:927 -> isGoogleInteraction
+    69:72:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):931:931 -> isGoogleInteraction
+    73:76:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):932:932 -> isGoogleInteraction
+    77:84:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):933:933 -> isGoogleInteraction
+    85:101:boolean isGoogleInteraction(android.view.View,android.app.PendingIntent):934:934 -> isGoogleInteraction
+    5:14:boolean isGoogleTarget(java.lang.Object):983:983 -> isGoogleTarget
+    15:21:boolean isGoogleTarget(java.lang.Object):984:984 -> isGoogleTarget
+    22:25:boolean isGoogleTarget(java.lang.Object):986:986 -> isGoogleTarget
+    26:37:boolean isGoogleTarget(java.lang.Object):987:987 -> isGoogleTarget
+    38:42:boolean isGoogleTarget(java.lang.Object):993:993 -> isGoogleTarget
+    1:12:boolean isGoogleTaskView(java.lang.Object):943:943 -> isGoogleTaskView
+    13:22:boolean isGoogleTaskView(java.lang.Object):945:945 -> isGoogleTaskView
+    23:28:boolean isGoogleTaskView(java.lang.Object):946:946 -> isGoogleTaskView
+    29:36:boolean isGoogleTaskView(java.lang.Object):948:948 -> isGoogleTaskView
+    37:42:boolean isGoogleTaskView(java.lang.Object):949:949 -> isGoogleTaskView
+    43:50:boolean isGoogleTaskView(java.lang.Object):951:951 -> isGoogleTaskView
+    51:58:boolean isGoogleTaskView(java.lang.Object):952:952 -> isGoogleTaskView
+    59:69:boolean isGoogleTaskView(java.lang.Object):953:953 -> isGoogleTaskView
+    70:79:boolean isGoogleTaskView(java.lang.Object):961:961 -> isGoogleTaskView
+    80:85:boolean isGoogleTaskView(java.lang.Object):962:962 -> isGoogleTaskView
+    86:93:boolean isGoogleTaskView(java.lang.Object):964:964 -> isGoogleTaskView
+    94:99:boolean isGoogleTaskView(java.lang.Object):965:965 -> isGoogleTaskView
+    100:107:boolean isGoogleTaskView(java.lang.Object):967:967 -> isGoogleTaskView
+    108:115:boolean isGoogleTaskView(java.lang.Object):968:968 -> isGoogleTaskView
+    116:127:boolean isGoogleTaskView(java.lang.Object):969:969 -> isGoogleTaskView
+    1:22:boolean isRecentBottomActive():733:733 -> isRecentBottomActive
+    1:22:boolean isRecentGoogleActive():729:729 -> isRecentGoogleActive
+    1:23:boolean isRecentWorkspaceActive():737:737 -> isRecentWorkspaceActive
+    4:8:boolean isValidSearchWidget(android.appwidget.AppWidgetProviderInfo):1084:1084 -> isValidSearchWidget
+    9:21:boolean isValidSearchWidget(android.appwidget.AppWidgetProviderInfo):1087:1087 -> isValidSearchWidget
+    22:27:boolean isValidSearchWidget(android.appwidget.AppWidgetProviderInfo):1090:1090 -> isValidSearchWidget
+    28:37:boolean isValidSearchWidget(android.appwidget.AppWidgetProviderInfo):1091:1091 -> isValidSearchWidget
+    38:43:boolean isValidSearchWidget(android.appwidget.AppWidgetProviderInfo):1094:1094 -> isValidSearchWidget
+    44:77:boolean isValidSearchWidget(android.appwidget.AppWidgetProviderInfo):1095:1095 -> isValidSearchWidget
+    78:108:boolean isValidSearchWidget(android.appwidget.AppWidgetProviderInfo):1096:1096 -> isValidSearchWidget
+    109:116:boolean isValidSearchWidget(android.appwidget.AppWidgetProviderInfo):1100:1100 -> isValidSearchWidget
+    5:11:boolean isViewInBottomSearch(android.view.View,java.lang.ClassLoader):1053:1053 -> isViewInBottomSearch
+    12:24:boolean isViewInBottomSearch(android.view.View,java.lang.ClassLoader):1059:1059 -> isViewInBottomSearch
+    25:31:boolean isViewInBottomSearch(android.view.View,java.lang.ClassLoader):1065:1065 -> isViewInBottomSearch
+    32:39:boolean isViewInBottomSearch(android.view.View,java.lang.ClassLoader):1068:1068 -> isViewInBottomSearch
+    40:56:boolean isViewInBottomSearch(android.view.View,java.lang.ClassLoader):1069:1069 -> isViewInBottomSearch
+    57:64:boolean isViewInBottomSearch(android.view.View,java.lang.ClassLoader):1072:1072 -> isViewInBottomSearch
+    65:73:boolean isViewInBottomSearch(android.view.View,java.lang.ClassLoader):1073:1073 -> isViewInBottomSearch
+    1:5:java.lang.Object $r8$lambda$C_apkmoDwlTSMuYLSbucSqOsaXs(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):0:0 -> j
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:java.lang.Object lambda$hookAnimations$11(io.github.libxposed.api.XposedInterface$Chain):370:370 -> k
+    7:20:java.lang.Object lambda$hookAnimations$11(io.github.libxposed.api.XposedInterface$Chain):372:372 -> k
+    21:32:java.lang.Object lambda$hookAnimations$11(io.github.libxposed.api.XposedInterface$Chain):373:373 -> k
+    33:35:java.lang.Object lambda$hookAnimations$11(io.github.libxposed.api.XposedInterface$Chain):374:374 -> k
+    36:51:java.lang.Object lambda$hookAnimations$11(io.github.libxposed.api.XposedInterface$Chain):376:376 -> k
+    52:54:java.lang.Object lambda$hookAnimations$11(io.github.libxposed.api.XposedInterface$Chain):377:377 -> k
+    55:59:java.lang.Object lambda$hookAnimations$11(io.github.libxposed.api.XposedInterface$Chain):381:381 -> k
+    2:9:java.lang.Object lambda$hookExportBottomSearch$19(io.github.libxposed.api.XposedInterface$Chain):521:521 -> l
+    10:21:java.lang.Object lambda$hookExportBottomSearch$19(io.github.libxposed.api.XposedInterface$Chain):522:522 -> l
+    22:33:java.lang.Object lambda$hookExportBottomSearch$19(io.github.libxposed.api.XposedInterface$Chain):523:523 -> l
+    34:36:java.lang.Object lambda$hookExportBottomSearch$19(io.github.libxposed.api.XposedInterface$Chain):524:524 -> l
+    37:41:java.lang.Object lambda$hookExportBottomSearch$19(io.github.libxposed.api.XposedInterface$Chain):527:527 -> l
+    1:12:java.lang.Object lambda$hookAnimations$10(io.github.libxposed.api.XposedInterface$Chain):356:356 -> lambda$hookAnimations$10
+    13:18:java.lang.Object lambda$hookAnimations$10(io.github.libxposed.api.XposedInterface$Chain):357:357 -> lambda$hookAnimations$10
+    19:22:java.lang.Object lambda$hookAnimations$10(io.github.libxposed.api.XposedInterface$Chain):358:358 -> lambda$hookAnimations$10
+    1:12:java.lang.Object lambda$hookAnimations$12(io.github.libxposed.api.XposedInterface$Chain):398:398 -> lambda$hookAnimations$12
+    13:18:java.lang.Object lambda$hookAnimations$12(io.github.libxposed.api.XposedInterface$Chain):399:399 -> lambda$hookAnimations$12
+    19:22:java.lang.Object lambda$hookAnimations$12(io.github.libxposed.api.XposedInterface$Chain):400:400 -> lambda$hookAnimations$12
+    2:9:java.lang.Object lambda$hookAnimations$13(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):418:418 -> lambda$hookAnimations$13
+    10:22:java.lang.Object lambda$hookAnimations$13(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):419:419 -> lambda$hookAnimations$13
+    23:24:java.lang.Object lambda$hookAnimations$13(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):420:420 -> lambda$hookAnimations$13
+    25:31:java.lang.Object lambda$hookAnimations$13(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):421:421 -> lambda$hookAnimations$13
+    32:35:java.lang.Object lambda$hookAnimations$13(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):422:422 -> lambda$hookAnimations$13
+    36:51:java.lang.Object lambda$hookAnimations$13(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):423:423 -> lambda$hookAnimations$13
+    52:56:java.lang.Object lambda$hookAnimations$13(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):425:425 -> lambda$hookAnimations$13
+    2:8:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):437:437 -> lambda$hookAnimations$14
+    9:14:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):438:438 -> lambda$hookAnimations$14
+    15:20:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):439:439 -> lambda$hookAnimations$14
+    21:26:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):440:440 -> lambda$hookAnimations$14
+    27:35:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):441:441 -> lambda$hookAnimations$14
+    36:38:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):442:442 -> lambda$hookAnimations$14
+    39:42:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):443:443 -> lambda$hookAnimations$14
+    43:52:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):444:444 -> lambda$hookAnimations$14
+    53:59:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):445:445 -> lambda$hookAnimations$14
+    60:61:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):447:447 -> lambda$hookAnimations$14
+    62:65:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):448:448 -> lambda$hookAnimations$14
+    66:75:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):449:449 -> lambda$hookAnimations$14
+    76:92:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):450:450 -> lambda$hookAnimations$14
+    93:97:java.lang.Object lambda$hookAnimations$14(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):453:453 -> lambda$hookAnimations$14
+    1:7:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):155:155 -> lambda$hookAnimations$2
+    8:13:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):160:160 -> lambda$hookAnimations$2
+    14:36:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):161:161 -> lambda$hookAnimations$2
+    37:44:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):162:162 -> lambda$hookAnimations$2
+    45:53:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):164:164 -> lambda$hookAnimations$2
+    54:57:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):165:165 -> lambda$hookAnimations$2
+    58:67:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):166:166 -> lambda$hookAnimations$2
+    68:79:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):167:167 -> lambda$hookAnimations$2
+    80:85:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):168:168 -> lambda$hookAnimations$2
+    86:95:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):172:172 -> lambda$hookAnimations$2
+    96:101:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):174:174 -> lambda$hookAnimations$2
+    102:111:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):180:180 -> lambda$hookAnimations$2
+    112:118:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):182:182 -> lambda$hookAnimations$2
+    119:137:java.lang.Object lambda$hookAnimations$2(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):184:184 -> lambda$hookAnimations$2
+    1:4:java.lang.Object lambda$hookAnimations$3(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):202:202 -> lambda$hookAnimations$3
+    5:10:java.lang.Object lambda$hookAnimations$3(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):203:203 -> lambda$hookAnimations$3
+    11:23:java.lang.Object lambda$hookAnimations$3(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):204:204 -> lambda$hookAnimations$3
+    24:32:java.lang.Object lambda$hookAnimations$3(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):205:205 -> lambda$hookAnimations$3
+    1:4:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):223:223 -> lambda$hookAnimations$4
+    5:10:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):224:224 -> lambda$hookAnimations$4
+    11:23:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):225:225 -> lambda$hookAnimations$4
+    24:35:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):226:226 -> lambda$hookAnimations$4
+    36:48:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):227:227 -> lambda$hookAnimations$4
+    49:55:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):228:228 -> lambda$hookAnimations$4
+    56:61:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):232:232 -> lambda$hookAnimations$4
+    62:65:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):233:233 -> lambda$hookAnimations$4
+    66:75:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):234:234 -> lambda$hookAnimations$4
+    76:88:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):235:235 -> lambda$hookAnimations$4
+    89:96:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):240:240 -> lambda$hookAnimations$4
+    97:106:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):241:241 -> lambda$hookAnimations$4
+    107:115:java.lang.Object lambda$hookAnimations$4(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):243:243 -> lambda$hookAnimations$4
+    1:7:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):268:268 -> lambda$hookAnimations$5
+    8:14:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):269:269 -> lambda$hookAnimations$5
+    15:16:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):271:271 -> lambda$hookAnimations$5
+    17:19:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):272:272 -> lambda$hookAnimations$5
+    20:23:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):273:273 -> lambda$hookAnimations$5
+    24:31:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):274:274 -> lambda$hookAnimations$5
+    32:48:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):276:276 -> lambda$hookAnimations$5
+    49:69:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):277:277 -> lambda$hookAnimations$5
+    70:74:java.lang.Object lambda$hookAnimations$5(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):282:282 -> lambda$hookAnimations$5
+    1:7:java.lang.Object lambda$hookAnimations$6(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):292:292 -> lambda$hookAnimations$6
+    8:13:java.lang.Object lambda$hookAnimations$6(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):293:293 -> lambda$hookAnimations$6
+    14:19:java.lang.Object lambda$hookAnimations$6(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):294:294 -> lambda$hookAnimations$6
+    20:38:java.lang.Object lambda$hookAnimations$6(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):295:295 -> lambda$hookAnimations$6
+    39:43:java.lang.Object lambda$hookAnimations$6(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):297:297 -> lambda$hookAnimations$6
+    44:48:java.lang.Object lambda$hookAnimations$6(java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):299:299 -> lambda$hookAnimations$6
+    1:6:java.lang.Object lambda$hookAnimations$7(io.github.libxposed.api.XposedInterface$Chain):309:309 -> lambda$hookAnimations$7
+    7:9:java.lang.Object lambda$hookAnimations$7(io.github.libxposed.api.XposedInterface$Chain):310:310 -> lambda$hookAnimations$7
+    10:14:java.lang.Object lambda$hookAnimations$7(io.github.libxposed.api.XposedInterface$Chain):312:312 -> lambda$hookAnimations$7
+    1:6:java.lang.Object lambda$hookAnimations$8(io.github.libxposed.api.XposedInterface$Chain):322:322 -> lambda$hookAnimations$8
+    7:9:java.lang.Object lambda$hookAnimations$8(io.github.libxposed.api.XposedInterface$Chain):323:323 -> lambda$hookAnimations$8
+    10:14:java.lang.Object lambda$hookAnimations$8(io.github.libxposed.api.XposedInterface$Chain):325:325 -> lambda$hookAnimations$8
+    1:6:java.lang.Object lambda$hookAnimations$9(io.github.libxposed.api.XposedInterface$Chain):335:335 -> lambda$hookAnimations$9
+    7:9:java.lang.Object lambda$hookAnimations$9(io.github.libxposed.api.XposedInterface$Chain):336:336 -> lambda$hookAnimations$9
+    10:14:java.lang.Object lambda$hookAnimations$9(io.github.libxposed.api.XposedInterface$Chain):338:338 -> lambda$hookAnimations$9
+    1:4:java.lang.Object lambda$hookContainerAndPopup$23(io.github.libxposed.api.XposedInterface$Chain):578:578 -> lambda$hookContainerAndPopup$23
+    5:10:java.lang.Object lambda$hookContainerAndPopup$23(io.github.libxposed.api.XposedInterface$Chain):580:580 -> lambda$hookContainerAndPopup$23
+    11:17:java.lang.Object lambda$hookContainerAndPopup$23(io.github.libxposed.api.XposedInterface$Chain):581:581 -> lambda$hookContainerAndPopup$23
+    18:30:java.lang.Object lambda$hookContainerAndPopup$23(io.github.libxposed.api.XposedInterface$Chain):583:583 -> lambda$hookContainerAndPopup$23
+    1:6:java.lang.Object lambda$hookContainerAndPopup$24(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):603:603 -> lambda$hookContainerAndPopup$24
+    7:13:java.lang.Object lambda$hookContainerAndPopup$24(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):604:604 -> lambda$hookContainerAndPopup$24
+    14:19:java.lang.Object lambda$hookContainerAndPopup$24(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):605:605 -> lambda$hookContainerAndPopup$24
+    20:25:java.lang.Object lambda$hookContainerAndPopup$24(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):608:608 -> lambda$hookContainerAndPopup$24
+    26:33:java.lang.Object lambda$hookContainerAndPopup$24(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):609:609 -> lambda$hookContainerAndPopup$24
+    34:41:java.lang.Object lambda$hookContainerAndPopup$24(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):612:612 -> lambda$hookContainerAndPopup$24
+    42:44:java.lang.Object lambda$hookContainerAndPopup$24(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):613:613 -> lambda$hookContainerAndPopup$24
+    45:49:java.lang.Object lambda$hookContainerAndPopup$24(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):619:619 -> lambda$hookContainerAndPopup$24
+    2:9:java.lang.Object lambda$hookExportBottomSearch$15(io.github.libxposed.api.XposedInterface$Chain):473:473 -> lambda$hookExportBottomSearch$15
+    10:15:java.lang.Object lambda$hookExportBottomSearch$15(io.github.libxposed.api.XposedInterface$Chain):474:474 -> lambda$hookExportBottomSearch$15
+    16:18:java.lang.Object lambda$hookExportBottomSearch$15(io.github.libxposed.api.XposedInterface$Chain):475:475 -> lambda$hookExportBottomSearch$15
+    19:21:java.lang.Object lambda$hookExportBottomSearch$15(io.github.libxposed.api.XposedInterface$Chain):477:477 -> lambda$hookExportBottomSearch$15
+    2:7:java.lang.Object lambda$hookExportBottomSearch$16(io.github.libxposed.api.XposedInterface$Chain):483:483 -> lambda$hookExportBottomSearch$16
+    8:14:java.lang.Object lambda$hookExportBottomSearch$16(io.github.libxposed.api.XposedInterface$Chain):484:484 -> lambda$hookExportBottomSearch$16
+    15:19:java.lang.Object lambda$hookExportBottomSearch$16(io.github.libxposed.api.XposedInterface$Chain):488:488 -> lambda$hookExportBottomSearch$16
+    1:6:java.lang.Object lambda$hookFeatureOption$0(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):106:106 -> lambda$hookFeatureOption$0
+    7:13:java.lang.Object lambda$hookFeatureOption$0(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):108:108 -> lambda$hookFeatureOption$0
+    14:17:java.lang.Object lambda$hookFeatureOption$0(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):109:109 -> lambda$hookFeatureOption$0
+    18:20:java.lang.Object lambda$hookFeatureOption$0(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):110:110 -> lambda$hookFeatureOption$0
+    21:28:java.lang.Object lambda$hookFeatureOption$0(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):111:111 -> lambda$hookFeatureOption$0
+    29:51:java.lang.Object lambda$hookFeatureOption$0(java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):113:113 -> lambda$hookFeatureOption$0
+    2:7:java.lang.Object lambda$hookSettingsAndLayoutCompat$25(io.github.libxposed.api.XposedInterface$Chain):646:646 -> lambda$hookSettingsAndLayoutCompat$25
+    8:18:java.lang.Object lambda$hookSettingsAndLayoutCompat$25(io.github.libxposed.api.XposedInterface$Chain):649:649 -> lambda$hookSettingsAndLayoutCompat$25
+    19:24:java.lang.Object lambda$hookSettingsAndLayoutCompat$25(io.github.libxposed.api.XposedInterface$Chain):650:650 -> lambda$hookSettingsAndLayoutCompat$25
+    25:32:java.lang.Object lambda$hookSettingsAndLayoutCompat$25(io.github.libxposed.api.XposedInterface$Chain):651:651 -> lambda$hookSettingsAndLayoutCompat$25
+    33:40:java.lang.Object lambda$hookSettingsAndLayoutCompat$25(io.github.libxposed.api.XposedInterface$Chain):652:652 -> lambda$hookSettingsAndLayoutCompat$25
+    41:43:java.lang.Object lambda$hookSettingsAndLayoutCompat$25(io.github.libxposed.api.XposedInterface$Chain):653:653 -> lambda$hookSettingsAndLayoutCompat$25
+    44:48:java.lang.Object lambda$hookSettingsAndLayoutCompat$25(io.github.libxposed.api.XposedInterface$Chain):658:658 -> lambda$hookSettingsAndLayoutCompat$25
+    1:10:java.lang.Object lambda$hookSettingsAndLayoutCompat$26(io.github.libxposed.api.XposedInterface$Chain):672:672 -> lambda$hookSettingsAndLayoutCompat$26
+    1:8:java.lang.Object lambda$hookSettingsAndLayoutCompat$27(io.github.libxposed.api.XposedInterface$Chain):683:683 -> lambda$hookSettingsAndLayoutCompat$27
+    9:11:java.lang.Object lambda$hookSettingsAndLayoutCompat$27(io.github.libxposed.api.XposedInterface$Chain):684:684 -> lambda$hookSettingsAndLayoutCompat$27
+    1:8:java.lang.Object lambda$hookSettingsAndLayoutCompat$28(io.github.libxposed.api.XposedInterface$Chain):694:694 -> lambda$hookSettingsAndLayoutCompat$28
+    9:11:java.lang.Object lambda$hookSettingsAndLayoutCompat$28(io.github.libxposed.api.XposedInterface$Chain):695:695 -> lambda$hookSettingsAndLayoutCompat$28
+    1:8:java.lang.Object lambda$hookSettingsAndLayoutCompat$29(io.github.libxposed.api.XposedInterface$Chain):714:714 -> lambda$hookSettingsAndLayoutCompat$29
+    9:11:java.lang.Object lambda$hookSettingsAndLayoutCompat$29(io.github.libxposed.api.XposedInterface$Chain):715:715 -> lambda$hookSettingsAndLayoutCompat$29
+    1:5:java.lang.Object $r8$lambda$KePAGOqjic4ntFuizAeWGU_Afjo(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> m
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$OeZQuuRlfNKEP-tJOHgGjhfAx44(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> n
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$Sz-Yvt38abriTB2qMyJ78w9cJzM(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> o
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:25:void onModuleLoaded(io.github.libxposed.api.XposedModuleInterface$ModuleLoadedParam):65:65 -> onModuleLoaded
+    1:13:void onPackageReady(io.github.libxposed.api.XposedModuleInterface$PackageReadyParam):70:70 -> onPackageReady
+    14:17:void onPackageReady(io.github.libxposed.api.XposedModuleInterface$PackageReadyParam):74:74 -> onPackageReady
+    18:25:void onPackageReady(io.github.libxposed.api.XposedModuleInterface$PackageReadyParam):75:75 -> onPackageReady
+    26:28:void onPackageReady(io.github.libxposed.api.XposedModuleInterface$PackageReadyParam):78:78 -> onPackageReady
+    29:31:void onPackageReady(io.github.libxposed.api.XposedModuleInterface$PackageReadyParam):81:81 -> onPackageReady
+    32:34:void onPackageReady(io.github.libxposed.api.XposedModuleInterface$PackageReadyParam):84:84 -> onPackageReady
+    35:37:void onPackageReady(io.github.libxposed.api.XposedModuleInterface$PackageReadyParam):87:87 -> onPackageReady
+    38:41:void onPackageReady(io.github.libxposed.api.XposedModuleInterface$PackageReadyParam):90:90 -> onPackageReady
+    1:5:java.lang.Object $r8$lambda$TK4o-E2POTfwkaNEFBmWpgvjc5o(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> p
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$ZQtCuNebRUkVIXasyHHZCKgSX4I(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> q
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$ZR2ppNF0GdDXJ5abKfuH_bqPOUE(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> r
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:2:android.view.View resolveLauncherView(java.lang.ClassLoader,java.lang.Object,java.lang.Object,java.lang.Object):741:742 -> resolveLauncherView
+    3:7:android.view.View resolveLauncherView(java.lang.ClassLoader,java.lang.Object,java.lang.Object,java.lang.Object):746:750 -> resolveLauncherView
+    8:12:android.view.View resolveLauncherView(java.lang.ClassLoader,java.lang.Object,java.lang.Object,java.lang.Object):757:761 -> resolveLauncherView
+    13:13:android.view.View resolveLauncherView(java.lang.ClassLoader,java.lang.Object,java.lang.Object,java.lang.Object):765:765 -> resolveLauncherView
+    14:14:android.view.View resolveLauncherView(java.lang.ClassLoader,java.lang.Object,java.lang.Object,java.lang.Object):767:767 -> resolveLauncherView
+    15:15:android.view.View resolveLauncherView(java.lang.ClassLoader,java.lang.Object,java.lang.Object,java.lang.Object):773:773 -> resolveLauncherView
+    16:16:android.view.View resolveLauncherView(java.lang.ClassLoader,java.lang.Object,java.lang.Object,java.lang.Object):775:775 -> resolveLauncherView
+    17:17:android.view.View resolveLauncherView(java.lang.ClassLoader,java.lang.Object,java.lang.Object,java.lang.Object):779:779 -> resolveLauncherView
+    1:4:java.lang.Object lambda$hookContainerAndPopup$21(io.github.libxposed.api.XposedInterface$Chain):561:561 -> s
+    5:10:java.lang.Object lambda$hookContainerAndPopup$21(io.github.libxposed.api.XposedInterface$Chain):563:563 -> s
+    11:18:java.lang.Object lambda$hookContainerAndPopup$21(io.github.libxposed.api.XposedInterface$Chain):564:564 -> s
+    2:7:java.lang.Object lambda$hookExportBottomSearch$20(io.github.libxposed.api.XposedInterface$Chain):533:533 -> t
+    8:13:java.lang.Object lambda$hookExportBottomSearch$20(io.github.libxposed.api.XposedInterface$Chain):534:534 -> t
+    14:16:java.lang.Object lambda$hookExportBottomSearch$20(io.github.libxposed.api.XposedInterface$Chain):535:535 -> t
+    17:21:java.lang.Object lambda$hookExportBottomSearch$20(io.github.libxposed.api.XposedInterface$Chain):537:537 -> t
+    2:9:java.lang.Object lambda$hookExportBottomSearch$17(io.github.libxposed.api.XposedInterface$Chain):494:494 -> u
+    10:21:java.lang.Object lambda$hookExportBottomSearch$17(io.github.libxposed.api.XposedInterface$Chain):495:495 -> u
+    22:33:java.lang.Object lambda$hookExportBottomSearch$17(io.github.libxposed.api.XposedInterface$Chain):496:496 -> u
+    34:36:java.lang.Object lambda$hookExportBottomSearch$17(io.github.libxposed.api.XposedInterface$Chain):497:497 -> u
+    37:41:java.lang.Object lambda$hookExportBottomSearch$17(io.github.libxposed.api.XposedInterface$Chain):500:500 -> u
+    1:5:java.lang.Object $r8$lambda$ezvKByMzCPKfXNu_Q0QVuvDF_Qs(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> v
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$fz5lxiX50wwRmAUaxEXyw46FrsM(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.Class,io.github.libxposed.api.XposedInterface$Chain):0:0 -> w
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$gI5P01YlHxGO9FKWoGKy93GbKVk(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,io.github.libxposed.api.XposedInterface$Chain):0:0 -> x
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$h8T0Cux_Vxjkb3mhSJNfoacoa8Q(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):0:0 -> y
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object $r8$lambda$oDOlkHZzuZX8DMwtTP1OSt-jrgs(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader,io.github.libxposed.api.XposedInterface$Chain):0:0 -> z
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda0 -> a:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$17b7822305a1c5c75c9ecd24df44ffd615d946026c773a8f352d07fb676ef92a$0.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.Class com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$17b7822305a1c5c75c9ecd24df44ffd615d946026c773a8f352d07fb676ef92a$0.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda0.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.Class):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda0.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda1 -> l:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda1.<init>():0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda1.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda10 -> b:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$8c6caa242ec66e2b548897ac310b57783510fb7d04468fe659688f44838066be$1.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda10.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda10.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda11 -> c:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$8c6caa242ec66e2b548897ac310b57783510fb7d04468fe659688f44838066be$2.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.Class com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$8c6caa242ec66e2b548897ac310b57783510fb7d04468fe659688f44838066be$2.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda11.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.Class):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda11.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda12 -> d:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$b73f84b1d668b05c31847b3f6ed69a0a67bfe84d1e6b8ded8b6a272f2e2d2da7$0.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda12.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda12.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda13 -> e:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$b73f84b1d668b05c31847b3f6ed69a0a67bfe84d1e6b8ded8b6a272f2e2d2da7$1.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda13.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda13.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda14 -> f:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$b73f84b1d668b05c31847b3f6ed69a0a67bfe84d1e6b8ded8b6a272f2e2d2da7$2.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda14.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda14.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda15 -> g:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$b73f84b1d668b05c31847b3f6ed69a0a67bfe84d1e6b8ded8b6a272f2e2d2da7$3.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda15.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda15.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda16 -> h:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$b73f84b1d668b05c31847b3f6ed69a0a67bfe84d1e6b8ded8b6a272f2e2d2da7$4.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda16.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda16.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda17 -> i:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$0.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.ClassLoader com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$0.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda17.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda17.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda18 -> j:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$10.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda18.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda18.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda19 -> k:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$11.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.ClassLoader com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$11.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda19.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda19.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda2 -> w:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda2.<init>():0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda2.run():0:0 -> run
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda20 -> m:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$12.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.ClassLoader com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$12.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda20.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda20.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda21 -> n:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$1.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.ClassLoader com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$1.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda21.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda21.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda22 -> o:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$2.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.ClassLoader com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$2.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda22.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda22.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda23 -> p:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$3.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.ClassLoader com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$3.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda23.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda23.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda24 -> q:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$4.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.ClassLoader com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$4.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:8:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda24.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule,java.lang.ClassLoader):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:9:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda24.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda25 -> r:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$5.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda25.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda25.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda26 -> s:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$6.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda26.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda26.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda27 -> t:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$7.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda27.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda27.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda28 -> u:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$cc91de4a465924fbd92b880eeb033666488609b527dc94cff271df19d2eab30b$8.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda28.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda28.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda29 -> v:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda29.<init>():0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda29.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda3 -> x:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$57a458b1169e9a1e699cd2084e3efa1e7f2b18c05342c20668c319d46a0e7f30$0.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda3.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda3.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda4 -> y:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$InternalSyntheticLambda$1$57a458b1169e9a1e699cd2084e3efa1e7f2b18c05342c20668c319d46a0e7f30$1.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda4.<init>(com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:7:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda4.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda5 -> z:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda5.<init>():0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda5.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda6 -> a0:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda6.<init>():0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda6.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda7 -> b0:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda7.<init>():0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda7.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda8 -> c0:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda8.<init>():0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda8.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}
+com.github.rove24.oplusqsb.OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda9 -> d0:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:4:void OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda9.<init>():0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:5:java.lang.Object OPlusGoogleSearchBoxModule$$ExternalSyntheticLambda9.intercept(io.github.libxposed.api.XposedInterface$Chain):0:0 -> intercept
+      # {"id":"com.android.tools.r8.synthesized"}

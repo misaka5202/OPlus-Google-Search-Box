@@ -1,0 +1,8 @@
+com.github.rove24.oplusqsb.app-pngs-0 D:\Download\Quick Share\OPlus Google Search Box\app\build\generated\res\pngs\release
+com.github.rove24.oplusqsb.app-updated_navigation_xml-1 D:\Download\Quick Share\OPlus Google Search Box\app\build\generated\updated_navigation_xml\release
+com.github.rove24.oplusqsb.app-packageReleaseResources-2 D:\Download\Quick Share\OPlus Google Search Box\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.github.rove24.oplusqsb.app-packageReleaseResources-3 D:\Download\Quick Share\OPlus Google Search Box\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.github.rove24.oplusqsb.app-release-4 D:\Download\Quick Share\OPlus Google Search Box\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.github.rove24.oplusqsb.app-main-5 D:\Download\Quick Share\OPlus Google Search Box\app\src\main\res
+com.github.rove24.oplusqsb.app-release-6 D:\Download\Quick Share\OPlus Google Search Box\app\src\release\res
+gradleHome-0 C:\Users\Rove\.gradle
